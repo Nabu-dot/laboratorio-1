@@ -8,11 +8,12 @@
 <body>
     <h1>Deben seleccionar un tema</h1>
      <h2>Integrantes</h2>.  
-    <p>Nombre del estudiante 1</p>
+    <p>Ovigildo Herrera</p>
     <p>Nombre del estudiante 2</p>
     <h2>Introducción</h2>
+    <p> </p>
     <h2>Contenido 1</h2>
-    <h2>Contenido 2</h2>
+    <p> La Inteligencia Artificial es una rama multidisciplinaria de las ciencias de la computación dedicada al diseño y desarrollo de sistemas, algoritmos y modelos matemáticos capaces de simular procesos cognitivos propios de la mente humana —tales como la percepción, el aprendizaje continuo, el razonamiento lógico, el procesamiento del lenguaje natural y la toma de decisiones autónoma—, con el propósito de procesar grandes volúmenes de datos, identificar patrones complejos e interacciones implícitas dentro de ellos, y adaptarse de forma iterativa a nueva información sin necesidad de ser explícitamente reprogramados para cada escenario.</p> 
     <h2>Conclusiones</h2
 </body>
 </html>
